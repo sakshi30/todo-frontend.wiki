@@ -1,0 +1,1 @@
+![Completed Tasks page screenshot](https://github.com/sakshi30/todo-frontend/blob/master/screenshots/Completed%20Tasks.png)
