@@ -1,5 +1,5 @@
 # web pages
-  1. Signup [fig. 1] //creates user
+  1. Signup [[https://github.com/sakshi30/todo-frontend/wiki/Sign-Up]] //creates user
   2. Login //logs user in
     - Redirections: 
       - [pg. 4]: login successful
