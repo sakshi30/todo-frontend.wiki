@@ -33,7 +33,7 @@
       - [pg. 10]: create new task having that particular label using ‘create task’ button
       - [pg. 11]: updating a particular task
   10. Create task //adds a task
-  11. Update task //updates a task
+  11. [Update task](https://github.com/sakshi30/todo-frontend/wiki/Update-Task) //updates a task
   12. User setting //can change name, password etc.
 ***
 # Features
