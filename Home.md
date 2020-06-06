@@ -1,4 +1,6 @@
-# web pages
+***
+# Web-pages
+***
   1. [Signup](https://github.com/sakshi30/todo-frontend/wiki/Sign-Up) //creates user
   2. [Login](https://github.com/sakshi30/todo-frontend/wiki/Login) //logs user in
     - Redirections: 
@@ -33,3 +35,17 @@
   10. Create task //adds a task
   11. Update task //updates a task
   12. User setting //can change name, password etc.
+***
+# Features
+***
+  1. Every table has sort (based on label, status, progress, and due date) and search features.
+  2. User can choose one of the following status: { "Not Started", "In Progress", "Completed" }
+  3. User can choose any of the pre-defined label, or add a new label.
+  4. Any task can have zero or more labels.
+  5. Forgot password functionality is provided based on the security question chosen by user.
+  6. Apart from viewing all the tasks, 3 important categorisations are provided
+     1. Archived tasks
+     2. Completed tasks: tasks with status set as 'completed'
+     3. Upcoming tasks: unarchived non-completed tasks, having due date in the future.
+  7. 
+***
