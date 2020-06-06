@@ -1,0 +1,1 @@
+![Archived Tasks page screenshot](https://github.com/sakshi30/todo-frontend/blob/master/screenshots/Archived%20Tasks.png)
