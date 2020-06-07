@@ -30,9 +30,9 @@
      - Redirections:
        - [pg. 10]: viewing all the tasks having a particular label.
   10. [Particular label](https://github.com/sakshi30/todo-frontend/wiki/Particular-Label) //displays list of all tasks of that particular labels
-     - Redirections:
-       - [pg. 11]: create new task having that particular label using ‘create task’ button
-       - [pg. 12]: updating a particular task
+      - Redirections:
+        - [pg. 11]: create new task having that particular label using ‘create task’ button
+        - [pg. 12]: updating a particular task
   11. [Create task](https://github.com/sakshi30/todo-frontend/wiki/Add-Task) //adds a task
   12. [Update task](https://github.com/sakshi30/todo-frontend/wiki/Update-Task) //updates a task
   13. [User setting](https://github.com/sakshi30/todo-frontend/wiki/User-Setting) //can change name, password etc.
