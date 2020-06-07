@@ -21,7 +21,7 @@
     - Redirections: 
       - [pg. 10]: create new task using ‘create task’ button
       - [pg. 11]: updating a particular task
-  7. <not yet done> All tasks //displays all tasks
+  7. [All tasks](https://github.com/sakshi30/todo-frontend/wiki/All-Tasks) //displays all tasks
     - Redirections:
       - [pg. 10]: create new task using ‘create task’ button
       - [pg. 11]: updating a particular task
@@ -32,9 +32,9 @@
     - Redirections:
       - [pg. 10]: create new task having that particular label using ‘create task’ button
       - [pg. 11]: updating a particular task
-  10. Create task //adds a task
+  10. [Create task](https://github.com/sakshi30/todo-frontend/wiki/Add-Task) //adds a task
   11. [Update task](https://github.com/sakshi30/todo-frontend/wiki/Update-Task) //updates a task
-  12. User setting //can change name, password etc.
+  12. [User setting](https://github.com/sakshi30/todo-frontend/wiki/User-Setting) //can change name, password etc.
 ***
 # Features
 ***
@@ -47,5 +47,4 @@
      1. Archived tasks
      2. Completed tasks: tasks with status set as 'completed'
      3. Upcoming tasks: unarchived non-completed tasks, having due date in the future.
-  7. 
 ***
